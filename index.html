@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>程序员减压神器 - 1024特别版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 大大的1024标题 -->
+        <header class="header">
+            <div class="logo-1024">
+                <span class="number-1024">1024</span>
+                <span class="subtitle">程序员减压神器</span>
+            </div>
+            <p class="description">专为程序员打造的减压工具集，让你的编程生活更轻松！</p>
+        </header>
+
+        <!-- 导航标签 -->
+        <nav class="nav-tabs">
+            <button class="tab-btn active" data-tab="tucao">代码吐槽</button>
+            <button class="tab-btn" data-tab="requirement">需求变更</button>
+            <button class="tab-btn" data-tab="bug-excuse">Bug借口</button>
+            <button class="tab-btn" data-tab="meditation">程序员冥想</button>
+        </nav>
+
+        <!-- 代码吐槽生成器 -->
+        <div id="tucao" class="tab-content active">
+            <div class="tool-card">
+                <h2>🗣️ 代码吐槽生成器</h2>
+                <p>面对祖传代码，让我们一起吐槽释放压力！</p>
+                <div class="input-group">
+                    <select id="codeType">
+                        <option value="legacy">祖传代码</option>
+                        <option value="colleague">同事代码</option>
+                        <option value="own">自己的烂代码</option>
+                        <option value="openSource">开源项目</option>
+                    </select>
+                    <button id="generateTucao" class="btn-primary">生成吐槽</button>
+                </div>
+                <div id="tucaoResult" class="result-box"></div>
+                <button id="copyTucao" class="btn-secondary" style="display:none;">复制吐槽</button>
+            </div>
+        </div>
+
+        <!-- 需求变更模拟器 -->
+        <div id="requirement" class="tab-content">
+            <div class="tool-card">
+                <h2>📋 需求变更模拟器</h2>
+                <p>提前适应产品经理的各种需求变更，增强心理承受能力！</p>
+                <div class="input-group">
+                    <select id="pmType">
+                        <option value="newbie">新手产品经理</option>
+                        <option value="experienced">资深产品经理</option>
+                        <option value="boss">老板亲自提需求</option>
+                        <option value="client">客户直接对接</option>
+                    </select>
+                    <button id="generateRequirement" class="btn-primary">模拟需求变更</button>
+                </div>
+                <div id="requirementResult" class="result-box"></div>
+                <div class="reaction-buttons">
+                    <button class="reaction-btn" data-reaction="calm">淡定接受</button>
+                    <button class="reaction-btn" data-reaction="angry">愤怒抗议</button>
+                    <button class="reaction-btn" data-reaction="sarcastic">讽刺回应</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bug借口生成器 -->
+        <div id="bug-excuse" class="tab-content">
+            <div class="tool-card">
+                <h2>🐛 Bug借口生成器</h2>
+                <p>为各种bug生成"合理"的解释，让测试无言以对！</p>
+                <div class="input-group">
+                    <select id="bugType">
+                        <option value="crash">程序崩溃</option>
+                        <option value="logic">逻辑错误</option>
+                        <option value="performance">性能问题</option>
+                        <option value="ui">界面问题</option>
+                        <option value="compatibility">兼容性问题</option>
+                    </select>
+                    <button id="generateExcuse" class="btn-primary">生成借口</button>
+                </div>
+                <div id="excuseResult" class="result-box"></div>
+                <div class="excuse-stats">
+                    <span>今日已生成借口：<span id="excuseCount">0</span> 个</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 程序员冥想 -->
+        <div id="meditation" class="tab-content">
+            <div class="tool-card">
+                <h2>🧘 程序员冥想</h2>
+                <p>在代码雨中放松身心，释放工作压力</p>
+                <div class="meditation-controls">
+                    <button id="startMeditation" class="btn-primary">开始冥想</button>
+                    <button id="stopMeditation" class="btn-secondary" style="display:none;">停止冥想</button>
+                    <div class="audio-controls">
+                        <label>
+                            <input type="checkbox" id="enableRain" checked> 代码雨音效
+                        </label>
+                        <label>
+                            <input type="checkbox" id="enableMusic"> 轻音乐
+                        </label>
+                    </div>
+                </div>
+                <canvas id="codeRain" class="meditation-canvas"></canvas>
+                <div id="meditationText" class="meditation-text"></div>
+            </div>
+        </div>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>🎉 Happy 1024 Programmer's Day! 🎉</p>
+            <p>愿天下程序员少点bug，多点头发！</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
